@@ -668,6 +668,8 @@ and Technology) et al. arXiv.* [[paper](https://arxiv.org/abs/2308.01423)]
 ## 4. Other Topics
 
 ### 4.1 Benchmarks for LLM-based Agents
+- [2026/04] **"ClawBench: Can AI Agents Complete Everyday Online Tasks?"** *Yuxuan Zhang et al.* arXiv. [[paper](https://arxiv.org/abs/2604.08523)] [[project page](https://claw-bench.com/)] [[code](https://github.com/TIGER-AI-Lab/ClawBench)]
+  - ClawBench evaluates AI agents on 153 everyday online tasks spanning 144 live websites and 15 categories, using request interception to prevent final real-world side effects.
 - [2023/11] **"MAgIC: Investigation of Large Language Model Powered Multi-Agent in Cognition, Adaptability, Rationality and Collaboration."** *Lin Xu et al.* (NUS, ByteDance, Stanford & UC Berkeley) arXiv. [[paper](https://arxiv.org/abs/2311.08562)] [[Project Page](https://zhiyuanhubj.github.io/MAgIC/)] [[Code](https://github.com/cathyxl/MAgIC)]
   - The work presents a benchmarking framework for evaluating LLMs in multi-agent settings, showing a 50% average improvement using Probabilistic Graphical Modeling.
 - [2023/10] **"Benchmarking Large Language Models As AI Research Agents."** *Qian Huang (Stanford) et al.* arXiv. [[paper](https://arxiv.org/abs/2310.03302)] [[code](https://github.com/snap-stanford/MLAgentBench)]
